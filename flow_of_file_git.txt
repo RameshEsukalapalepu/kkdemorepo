@@ -1,0 +1,4 @@
+1. Working Directory - You create/edit files here
+2. Staging Area - You prepare selected files to be saved
+3. Local Repository - you commit and save your work
+4. Remote Repository - You push it to Github.
